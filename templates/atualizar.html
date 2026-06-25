@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block titulo %}
+<h2>Atualizar Livro</h2>
+{% endblock %}
+{% block conteudo %}
+<form action="/biblioteca/atualizar?isbn={{ livro.isbn }}" method="POST">
+    <label>ISBN: <input type="text" name="isbn" value="{{ livro.isbn }}" readonly></label><br>
+    <label>Título: <input type="text" name="titulo" value="{{ livro.titulo }}" required></label><br>
+    <label>Autor: <input type="text" name="autor" value="{{ livro.autor }}" required></label><br>
+    <label>Gênero: <input type="text" name="genero" value="{{ livro.genero }}" required></label><br>
+    <label>Ano Publicação: <input type="text" name="ano_publicacao" value="{{ livro.ano_publicacao }}" required></label><br>
+    <label>Editora: <input type="text" name="editora" value="{{ livro.editora }}" required></label><br>
+    <label>Páginas: <input type="text" name="paginas" value="{{ livro.paginas }}" required></label><br>
+    <label>Status: <input type="text" name="status" value="{{ livro.status }}" required></label><br>
+    <label>Localização: <input type="text" name="localizacao" value="{{ livro.localizacao }}" required></label><br>
+    <button type="submit">Atualizar Livro</button>
+</form>
+<br>
+<a href="{{ url_for('biblio') }}">Cancelar</a>
+{% endblock %}

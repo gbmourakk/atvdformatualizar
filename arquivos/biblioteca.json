@@ -1,0 +1,101 @@
+[
+    {
+        "isbn": "978-8535914849",
+        "titulo": "1984",
+        "autor": "George Orwell",
+        "genero": "Distopia",
+        "ano_publicacao": 1949,
+        "editora": "Companhia das Letras",
+        "paginas": 416,
+        "status": "disponivel",
+        "localizacao": "Estante A1, Prateleira 2"
+    },
+    {
+        "isbn": "978-8535909555",
+        "titulo": "A revolução dos Bichos",
+        "autor": "George Orwell",
+        "genero": "Distopia",
+        "ano_publicacao": 1945,
+        "editora": "Companhia das Letras",
+        "paginas": 92,
+        "status": "disponivel",
+        "localizacao": "Estante A1, Prateleira 2"
+    },
+    {
+        "isbn": "978-8535914899",
+        "titulo": "1984",
+        "autor": "gb",
+        "genero": "Distopia",
+        "ano_publicacao": 1949,
+        "editora": "Companhia das Letras",
+        "paginas": 416,
+        "status": "disponivel",
+        "localizacao": "Estante A1, Prateleira 2"
+    },
+    {
+        "ano_publicacao": 2008,
+        "autor": "gabriel",
+        "editora": "Companhia das Letras",
+        "genero": "Distopia",
+        "isbn": "978-8535914899",
+        "localizacao": "Estante A1, Prateleira 2",
+        "paginas": 416,
+        "status": "disponivel",
+        "titulo": "1984"
+    },
+    {
+        "ano_publicacao": 1970,
+        "autor": "Gebezao",
+        "editora": "Companhia das Letras",
+        "genero": "Distopia",
+        "isbn": "978-853xxxxxx",
+        "localizacao": "Estante A1, Prateleira 2",
+        "paginas": 416,
+        "status": "disponivel",
+        "titulo": "1984"
+    },
+    {
+        "isbn": "122222222",
+        "titulo": "ola",
+        "autor": "gb da silva",
+        "genero": "H",
+        "ano_publicacao": "1999",
+        "editora": "panini",
+        "paginas": "120",
+        "status": "indisponivel",
+        "localizacao": "aqui"
+    },
+    {
+        "isbn": "111111",
+        "titulo": "aaaa",
+        "autor": "bbbb",
+        "genero": "homi",
+        "ano_publicacao": "1999",
+        "editora": "panini",
+        "paginas": "9",
+        "status": "disponivel",
+        "localizacao": "aqui"
+    },
+    {
+        "isbn": "111111",
+        "titulo": "aaaa",
+        "autor": "bbbb",
+        "genero": "homi",
+        "ano_publicacao": "1999",
+        "editora": "panini",
+        "paginas": "9",
+        "status": "disponivel",
+        "localizacao": "aqui"
+    },
+    {
+        "isbn": "22",
+        "titulo": "333",
+        "autor": "blej",
+        "genero": "romance",
+        "ano_publicacao": "1999",
+        "editora": "panini",
+        "paginas": "2000",
+        "status": "disponivel",
+        "localizacao": "aqui"
+    }
+]
